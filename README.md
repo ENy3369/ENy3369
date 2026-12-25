@@ -20,3 +20,4 @@ Je m’intéresse à la sécurité applicative, à la détection d’incidents e
 - **CTF web** · Je m’entraîne sur Root-Me et Hack The Box à analyser des échanges HTTP, des injections SQL et du code JavaScript.
 - **PKI et SSH** · Je pratique la vérification de certificats et d’empreintes de clés hôtes SSH dans un environnement Kali Linux virtualisé.
 - **LM Studio × Shodan** · Je teste un pont MCP pour la recherche réseau et la consultation d’adresses IP. Une requête InternetDB a été testée, et l’intégration dans le chat LM Studio reste à valider.
+- **Pi-hole sur Raspberry Pi** · J’héberge un serveur DNS filtrant qui bloque les domaines publicitaires et de pistage sur mon réseau domestique. Il partage le Raspberry Pi avec un serveur web Apache, et j’ai vérifié le blocage en IPv4 et en IPv6.
